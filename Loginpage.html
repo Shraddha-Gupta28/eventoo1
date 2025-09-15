@@ -2,28 +2,31 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Evento - Login & Register</title>
  <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
   <!-- Navbar -->
  <nav class="navbar">
     <div class="logo">Evento✨</div>
-    <ul class="nav-links">
-      <li><a href="http://127.0.0.1:5500/index.html">Home</a></li>
-      <li><a href="http://127.0.0.1:5500/about.html">About</a></li>
-      <li><a href="http://127.0.0.1:5500/services.html">Services</a></li>
-      <li><a href="http://127.0.0.1:5500/contact.html" class="active">Contact</a></li>
-      <li><a href="http://127.0.0.1:5500/Loginpage.html">Login</a></li>
-    </ul>
+    <ul>
+        <li><a href="./index.html">Home</a></li>
+       <li><a href="./gallery.html">Gallery</a></li>
+      <li><a href="./services.html">Services</a></li>
+      <li><a href="./contact.html" class="active">Contact</a></li>
+       <li><a href="./about.html">About</a></li>
+      <li><a href="./Loginpage.html">Login</a></li>
+      </ul>
   </nav>
 
   <!-- Main -->
   <main>
     <!-- Login -->
-    <div class="form-box active" id="login-box">
+    <div class="form-box active" id="login-box" style="padding-top: 10";>
       <h2>Login</h2>
       <form>
         <input type="email" placeholder="Enter your email" required>
@@ -34,10 +37,10 @@
     </div>
 
     <!-- Register -->
-    <div class="form-box" id="register-box">
-      <h2>Register</h2>
+    <div class="form-box" id="register-box" style="padding-top: 10";>
+      <h2> Register </h2>
       <form>
-        <input type="text" placeholder="Full Name" required>
+        <input type= "text" placeholder="Full Name" required>
         <input type="email" placeholder="Enter your email" required>
         <input type="password" placeholder="Create password" required>
         <input type="password" placeholder="Confirm password" required>
